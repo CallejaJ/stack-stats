@@ -28,19 +28,19 @@
   <text x="20" y="30" class="title">⚡ Languages Used</text>
 
   <!-- Last updated -->
-  <text x="475" y="30" class="updated" text-anchor="end">Updated Dec 29, 2026</text>
+  <text x="475" y="30" class="updated" text-anchor="end">Updated Dec 30, 2026</text>
 
   <!-- Stacked bar background track -->
   <rect x="20" y="52" width="455" height="10" rx="5" fill="#21262d" />
 
   <!-- Stacked bar segments (clipped to rounded track) -->
   <g clip-path="url(#bar-clip)">
-    <rect x="20.00" y="52" width="297.43" height="10" fill="#3178c6" />
-    <rect x="317.43" y="52" width="41.81" height="10" fill="#f1e05a" />
-    <rect x="359.24" y="52" width="39.65" height="10" fill="#e34c26" />
-    <rect x="398.88" y="52" width="36.73" height="10" fill="#AA6746" />
-    <rect x="435.61" y="52" width="19.87" height="10" fill="#ff5a03" />
-    <rect x="455.48" y="52" width="16.15" height="10" fill="#563d7c" />
+    <rect x="20.00" y="52" width="297.40" height="10" fill="#3178c6" />
+    <rect x="317.40" y="52" width="41.80" height="10" fill="#f1e05a" />
+    <rect x="359.20" y="52" width="39.64" height="10" fill="#e34c26" />
+    <rect x="398.85" y="52" width="36.72" height="10" fill="#AA6746" />
+    <rect x="435.57" y="52" width="19.89" height="10" fill="#ff5a03" />
+    <rect x="455.46" y="52" width="16.17" height="10" fill="#563d7c" />
     <rect x="471.63" y="52" width="2.00" height="10" fill="#3572A5" />
     <rect x="473.63" y="52" width="2.00" height="10" fill="#844FBA" />
     <rect x="475.63" y="52" width="2.00" height="10" fill="#8b949e" />
@@ -54,7 +54,7 @@
     <g transform="translate(20, 76)">
       <circle cx="5" cy="5" r="5" fill="#3178c6" />
       <text x="14" y="9" class="lang-name">TypeScript</text>
-      <text x="14" y="9" class="lang-pct" dx="72">65.37%</text>
+      <text x="14" y="9" class="lang-pct" dx="72">65.36%</text>
     </g>
     <g transform="translate(171.66666666666666, 76)">
       <circle cx="5" cy="5" r="5" fill="#f1e05a" />
