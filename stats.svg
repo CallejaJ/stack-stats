@@ -28,25 +28,25 @@
   <text x="20" y="30" class="title">⚡ Languages Used</text>
 
   <!-- Last updated -->
-  <text x="475" y="30" class="updated" text-anchor="end">Updated Dec 30, 2026</text>
+  <text x="475" y="30" class="updated" text-anchor="end">Updated Dec 31, 2026</text>
 
   <!-- Stacked bar background track -->
   <rect x="20" y="52" width="455" height="10" rx="5" fill="#21262d" />
 
   <!-- Stacked bar segments (clipped to rounded track) -->
   <g clip-path="url(#bar-clip)">
-    <rect x="20.00" y="52" width="297.40" height="10" fill="#3178c6" />
-    <rect x="317.40" y="52" width="41.80" height="10" fill="#f1e05a" />
-    <rect x="359.20" y="52" width="39.64" height="10" fill="#e34c26" />
-    <rect x="398.85" y="52" width="36.72" height="10" fill="#AA6746" />
-    <rect x="435.57" y="52" width="19.89" height="10" fill="#ff5a03" />
-    <rect x="455.46" y="52" width="16.17" height="10" fill="#563d7c" />
-    <rect x="471.63" y="52" width="2.00" height="10" fill="#3572A5" />
-    <rect x="473.63" y="52" width="2.00" height="10" fill="#844FBA" />
-    <rect x="475.63" y="52" width="2.00" height="10" fill="#8b949e" />
-    <rect x="477.63" y="52" width="2.00" height="10" fill="#b07219" />
-    <rect x="479.63" y="52" width="2.00" height="10" fill="#89e051" />
-    <rect x="481.63" y="52" width="2.00" height="10" fill="#384d54" />
+    <rect x="20.00" y="52" width="295.03" height="10" fill="#3178c6" />
+    <rect x="315.03" y="52" width="42.45" height="10" fill="#f1e05a" />
+    <rect x="357.48" y="52" width="40.22" height="10" fill="#e34c26" />
+    <rect x="397.71" y="52" width="37.26" height="10" fill="#AA6746" />
+    <rect x="434.97" y="52" width="20.18" height="10" fill="#ff5a03" />
+    <rect x="455.15" y="52" width="16.43" height="10" fill="#563d7c" />
+    <rect x="471.58" y="52" width="2.00" height="10" fill="#3572A5" />
+    <rect x="473.58" y="52" width="2.00" height="10" fill="#844FBA" />
+    <rect x="475.58" y="52" width="2.00" height="10" fill="#8b949e" />
+    <rect x="477.58" y="52" width="2.00" height="10" fill="#b07219" />
+    <rect x="479.58" y="52" width="2.00" height="10" fill="#89e051" />
+    <rect x="481.58" y="52" width="2.00" height="10" fill="#384d54" />
   </g>
 
   <!-- Legend -->
@@ -54,37 +54,37 @@
     <g transform="translate(20, 76)">
       <circle cx="5" cy="5" r="5" fill="#3178c6" />
       <text x="14" y="9" class="lang-name">TypeScript</text>
-      <text x="14" y="9" class="lang-pct" dx="72">65.36%</text>
+      <text x="14" y="9" class="lang-pct" dx="72">64.84%</text>
     </g>
     <g transform="translate(171.66666666666666, 76)">
       <circle cx="5" cy="5" r="5" fill="#f1e05a" />
       <text x="14" y="9" class="lang-name">JavaScript</text>
-      <text x="14" y="9" class="lang-pct" dx="72">9.19%</text>
+      <text x="14" y="9" class="lang-pct" dx="72">9.33%</text>
     </g>
     <g transform="translate(323.3333333333333, 76)">
       <circle cx="5" cy="5" r="5" fill="#e34c26" />
       <text x="14" y="9" class="lang-name">HTML</text>
-      <text x="14" y="9" class="lang-pct" dx="28.8">8.71%</text>
+      <text x="14" y="9" class="lang-pct" dx="28.8">8.84%</text>
     </g>
     <g transform="translate(20, 98)">
       <circle cx="5" cy="5" r="5" fill="#AA6746" />
       <text x="14" y="9" class="lang-name">Solidity</text>
-      <text x="14" y="9" class="lang-pct" dx="57.6">8.07%</text>
+      <text x="14" y="9" class="lang-pct" dx="57.6">8.19%</text>
     </g>
     <g transform="translate(171.66666666666666, 98)">
       <circle cx="5" cy="5" r="5" fill="#ff5a03" />
       <text x="14" y="9" class="lang-name">Astro</text>
-      <text x="14" y="9" class="lang-pct" dx="36">4.37%</text>
+      <text x="14" y="9" class="lang-pct" dx="36">4.44%</text>
     </g>
     <g transform="translate(323.3333333333333, 98)">
       <circle cx="5" cy="5" r="5" fill="#563d7c" />
       <text x="14" y="9" class="lang-name">CSS</text>
-      <text x="14" y="9" class="lang-pct" dx="21.6">3.55%</text>
+      <text x="14" y="9" class="lang-pct" dx="21.6">3.61%</text>
     </g>
     <g transform="translate(20, 120)">
       <circle cx="5" cy="5" r="5" fill="#3572A5" />
       <text x="14" y="9" class="lang-name">Python</text>
-      <text x="14" y="9" class="lang-pct" dx="43.2">0.36%</text>
+      <text x="14" y="9" class="lang-pct" dx="43.2">0.37%</text>
     </g>
     <g transform="translate(171.66666666666666, 120)">
       <circle cx="5" cy="5" r="5" fill="#844FBA" />
